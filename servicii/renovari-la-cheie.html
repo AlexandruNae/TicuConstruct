@@ -114,20 +114,5 @@
         mobileOverlay.addEventListener('click', toggleMenu);
         mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
         document.getElementById('mobile-oferta-btn')?.addEventListener('click', toggleMenu);
-        if (window.location.hash === '#multumim') {
-            document.getElementById('multumim-msg').classList.remove('hidden');
-            window.scrollTo({ top: document.getElementById('cerere-oferta').offsetTop - 80, behavior: 'smooth' });
-        }
-        const telefonInput = document.getElementById('telefon');
-        telefonInput?.addEventListener('input', function () {
-            const startsWithPlus = this.value.startsWith('+');
-            let cleaned = this.value.replace(/[^\d+\s-]/g, '');
-            if (startsWithPlus) {
-                cleaned = '+' + cleaned.slice(1).replace(/[+]/g, '');
-            } else {
-                cleaned = cleaned.replace(/[+]/g, '');
-            }
-            this.value = cleaned;
-        });
     
     </script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel=stylesheet></body></html>
